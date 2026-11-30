@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T07:11:55.456736+00:00",
+  "updated_at": "2026-11-30T20:58:26.688290+00:00",
   "health": {
     "status": "stalled",
     "summary": "Transcript collection is blocked by YouTube.",
@@ -10,11 +10,11 @@
   },
   "last_scan": {
     "runner": "github",
-    "started_at": "2026-11-30T07:11:52.413273+00:00",
-    "finished_at": "2026-11-30T07:11:55.456039+00:00",
-    "duration_seconds": 3.04,
-    "new_detections": 78,
-    "sweep_number": 492,
+    "started_at": "2026-11-30T20:58:21.305643+00:00",
+    "finished_at": "2026-11-30T20:58:26.687801+00:00",
+    "duration_seconds": 5.38,
+    "new_detections": 98,
+    "sweep_number": 493,
     "status": "warning"
   },
   "last_transcript_run": {
@@ -51,19 +51,19 @@
     }
   },
   "detections": {
-    "total": 1680,
-    "new_this_run": 78,
+    "total": 1687,
+    "new_this_run": 98,
     "by_platform": {
-      "Google Alerts": 1279,
-      "YouTube": 291,
-      "Substack": 110
+      "YouTube": 290,
+      "Google Alerts": 1286,
+      "Substack": 111
     }
   },
   "transcripts": {
     "downloaded_total": 0,
     "downloaded_this_run": 0,
     "linked_to_live_feed": 0,
-    "awaiting_collection": 291,
+    "awaiting_collection": 290,
     "unavailable": 0,
     "coverage_percent": 0.0,
     "retry_queue": 1,
@@ -74,7 +74,7 @@
     "enabled": 28,
     "successful": 24,
     "failed": 4,
-    "items_read": 232,
+    "items_read": 233,
     "failures": [
       {
         "source": "Johnny Rocket",
@@ -95,7 +95,7 @@
     ]
   },
   "archive": {
-    "updated_at": "2026-11-30T07:11:55.454295+00:00",
+    "updated_at": "2026-11-30T20:58:26.686522+00:00",
     "months": [
       {
         "month": "2023-06",
@@ -204,17 +204,17 @@
       },
       {
         "month": "2026-11",
-        "items": 1647,
+        "items": 1678,
         "path": "2026-11.json"
       }
     ],
     "month_count": 22,
-    "total_archived_detections": 8355
+    "total_archived_detections": 8386
   },
   "warnings": [
     "4 source(s) failed during the latest scan.",
     "Transcript collection is blocked by YouTube.",
-    "291 YouTube detections are awaiting transcripts."
+    "290 YouTube detections are awaiting transcripts."
   ],
   "errors": []
 }
