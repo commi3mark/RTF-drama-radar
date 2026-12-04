@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T10:09:32.819396+00:00",
+  "updated_at": "2026-12-04T20:31:12.115922+00:00",
   "health": {
     "status": "stalled",
     "summary": "Transcript collection is blocked by YouTube.",
@@ -10,11 +10,11 @@
   },
   "last_scan": {
     "runner": "github",
-    "started_at": "2026-12-04T10:09:28.863740+00:00",
-    "finished_at": "2026-12-04T10:09:32.818888+00:00",
-    "duration_seconds": 3.96,
-    "new_detections": 141,
-    "sweep_number": 497,
+    "started_at": "2026-12-04T20:31:06.191055+00:00",
+    "finished_at": "2026-12-04T20:31:12.115007+00:00",
+    "duration_seconds": 5.92,
+    "new_detections": 106,
+    "sweep_number": 498,
     "status": "warning"
   },
   "last_transcript_run": {
@@ -51,12 +51,12 @@
     }
   },
   "detections": {
-    "total": 1721,
-    "new_this_run": 141,
+    "total": 1730,
+    "new_this_run": 106,
     "by_platform": {
       "YouTube": 287,
-      "Google Alerts": 1324,
-      "Substack": 110
+      "Google Alerts": 1335,
+      "Substack": 108
     }
   },
   "transcripts": {
@@ -72,10 +72,14 @@
   "sources": {
     "configured": 29,
     "enabled": 28,
-    "successful": 25,
-    "failed": 3,
-    "items_read": 282,
+    "successful": 24,
+    "failed": 4,
+    "items_read": 260,
     "failures": [
+      {
+        "source": "Johnny Rocket",
+        "error": "RuntimeError: <unknown>:2:1326: not well-formed (invalid token)"
+      },
       {
         "source": "KatyDid",
         "error": "RuntimeError: <unknown>:3:11: not well-formed (invalid token)"
@@ -91,7 +95,7 @@
     ]
   },
   "archive": {
-    "updated_at": "2026-12-04T10:09:32.817854+00:00",
+    "updated_at": "2026-12-04T20:31:12.113821+00:00",
     "months": [
       {
         "month": "2023-06",
@@ -205,15 +209,15 @@
       },
       {
         "month": "2026-12",
-        "items": 193,
+        "items": 228,
         "path": "2026-12.json"
       }
     ],
     "month_count": 23,
-    "total_archived_detections": 8601
+    "total_archived_detections": 8636
   },
   "warnings": [
-    "3 source(s) failed during the latest scan.",
+    "4 source(s) failed during the latest scan.",
     "Transcript collection is blocked by YouTube.",
     "287 YouTube detections are awaiting transcripts."
   ],
