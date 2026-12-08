@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T10:24:19.818590+00:00",
+  "updated_at": "2026-12-08T23:19:20.599446+00:00",
   "health": {
     "status": "stalled",
     "summary": "Transcript collection is blocked by YouTube.",
@@ -10,11 +10,11 @@
   },
   "last_scan": {
     "runner": "github",
-    "started_at": "2026-12-08T10:24:15.329019+00:00",
-    "finished_at": "2026-12-08T10:24:19.818046+00:00",
-    "duration_seconds": 4.49,
+    "started_at": "2026-12-08T23:19:15.314249+00:00",
+    "finished_at": "2026-12-08T23:19:20.598711+00:00",
+    "duration_seconds": 5.28,
     "new_detections": 106,
-    "sweep_number": 506,
+    "sweep_number": 507,
     "status": "warning"
   },
   "last_transcript_run": {
@@ -51,19 +51,19 @@
     }
   },
   "detections": {
-    "total": 1793,
+    "total": 1800,
     "new_this_run": 106,
     "by_platform": {
-      "YouTube": 298,
+      "YouTube": 300,
       "Google Alerts": 1391,
-      "Substack": 104
+      "Substack": 109
     }
   },
   "transcripts": {
     "downloaded_total": 0,
     "downloaded_this_run": 0,
     "linked_to_live_feed": 0,
-    "awaiting_collection": 298,
+    "awaiting_collection": 300,
     "unavailable": 0,
     "coverage_percent": 0.0,
     "retry_queue": 1,
@@ -74,7 +74,7 @@
     "enabled": 28,
     "successful": 24,
     "failed": 4,
-    "items_read": 264,
+    "items_read": 237,
     "failures": [
       {
         "source": "Johnny Rocket",
@@ -95,7 +95,7 @@
     ]
   },
   "archive": {
-    "updated_at": "2026-12-08T10:24:19.817028+00:00",
+    "updated_at": "2026-12-08T23:19:20.597494+00:00",
     "months": [
       {
         "month": "2023-06",
@@ -209,17 +209,17 @@
       },
       {
         "month": "2026-12",
-        "items": 498,
+        "items": 527,
         "path": "2026-12.json"
       }
     ],
     "month_count": 23,
-    "total_archived_detections": 8906
+    "total_archived_detections": 8935
   },
   "warnings": [
     "4 source(s) failed during the latest scan.",
     "Transcript collection is blocked by YouTube.",
-    "298 YouTube detections are awaiting transcripts."
+    "300 YouTube detections are awaiting transcripts."
   ],
   "errors": []
 }
