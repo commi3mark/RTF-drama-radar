@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T10:01:22.642839+00:00",
+  "updated_at": "2026-12-12T05:30:03.531810+00:00",
   "health": {
     "status": "stalled",
     "summary": "Transcript collection is blocked by YouTube.",
@@ -10,11 +10,11 @@
   },
   "last_scan": {
     "runner": "github",
-    "started_at": "2026-12-11T10:01:14.377568+00:00",
-    "finished_at": "2026-12-11T10:01:22.642397+00:00",
-    "duration_seconds": 8.26,
-    "new_detections": 127,
-    "sweep_number": 511,
+    "started_at": "2026-12-12T05:29:59.151826+00:00",
+    "finished_at": "2026-12-12T05:30:03.531094+00:00",
+    "duration_seconds": 4.38,
+    "new_detections": 82,
+    "sweep_number": 512,
     "status": "warning"
   },
   "last_transcript_run": {
@@ -51,19 +51,19 @@
     }
   },
   "detections": {
-    "total": 1843,
-    "new_this_run": 127,
+    "total": 1852,
+    "new_this_run": 82,
     "by_platform": {
-      "YouTube": 311,
-      "Google Alerts": 1420,
-      "Substack": 112
+      "Google Alerts": 1431,
+      "YouTube": 312,
+      "Substack": 109
     }
   },
   "transcripts": {
     "downloaded_total": 0,
     "downloaded_this_run": 0,
     "linked_to_live_feed": 0,
-    "awaiting_collection": 311,
+    "awaiting_collection": 312,
     "unavailable": 0,
     "coverage_percent": 0.0,
     "retry_queue": 1,
@@ -72,16 +72,32 @@
   "sources": {
     "configured": 29,
     "enabled": 28,
-    "successful": 24,
-    "failed": 4,
-    "items_read": 255,
+    "successful": 15,
+    "failed": 13,
+    "items_read": 140,
     "failures": [
       {
         "source": "Johnny Rocket",
         "error": "RuntimeError: <unknown>:2:1326: not well-formed (invalid token)"
       },
       {
+        "source": "Ethan Van Sciver",
+        "error": "RuntimeError: <unknown>:3:11: not well-formed (invalid token)"
+      },
+      {
         "source": "KatyDid",
+        "error": "RuntimeError: <unknown>:3:11: not well-formed (invalid token)"
+      },
+      {
+        "source": "Elissa Clips",
+        "error": "RuntimeError: <unknown>:3:11: not well-formed (invalid token)"
+      },
+      {
+        "source": "Liam Gray",
+        "error": "RuntimeError: <unknown>:3:11: not well-formed (invalid token)"
+      },
+      {
+        "source": "Shane Davis",
         "error": "RuntimeError: <unknown>:3:11: not well-formed (invalid token)"
       },
       {
@@ -89,13 +105,33 @@
         "error": "RuntimeError: <unknown>:3:11: not well-formed (invalid token)"
       },
       {
+        "source": "FFS Cast",
+        "error": "RuntimeError: <unknown>:3:11: not well-formed (invalid token)"
+      },
+      {
+        "source": "ComicsGate Commandos",
+        "error": "RuntimeError: <unknown>:3:11: not well-formed (invalid token)"
+      },
+      {
+        "source": "Ya Boi Zack",
+        "error": "RuntimeError: <unknown>:3:11: not well-formed (invalid token)"
+      },
+      {
+        "source": "Finatra",
+        "error": "RuntimeError: <unknown>:3:11: not well-formed (invalid token)"
+      },
+      {
         "source": "Dark Gift",
+        "error": "RuntimeError: <unknown>:3:11: not well-formed (invalid token)"
+      },
+      {
+        "source": "Piper",
         "error": "RuntimeError: <unknown>:3:11: not well-formed (invalid token)"
       }
     ]
   },
   "archive": {
-    "updated_at": "2026-12-11T10:01:22.641433+00:00",
+    "updated_at": "2026-12-12T05:30:03.529385+00:00",
     "months": [
       {
         "month": "2023-06",
@@ -209,17 +245,17 @@
       },
       {
         "month": "2026-12",
-        "items": 698,
+        "items": 766,
         "path": "2026-12.json"
       }
     ],
     "month_count": 23,
-    "total_archived_detections": 9106
+    "total_archived_detections": 9174
   },
   "warnings": [
-    "4 source(s) failed during the latest scan.",
+    "13 source(s) failed during the latest scan.",
     "Transcript collection is blocked by YouTube.",
-    "311 YouTube detections are awaiting transcripts."
+    "312 YouTube detections are awaiting transcripts."
   ],
   "errors": []
 }
