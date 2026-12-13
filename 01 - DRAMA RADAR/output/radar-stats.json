@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T23:51:05.003193+00:00",
+  "updated_at": "2026-12-13T12:32:07.793310+00:00",
   "health": {
     "status": "stalled",
     "summary": "Transcript collection is blocked by YouTube.",
@@ -10,11 +10,11 @@
   },
   "last_scan": {
     "runner": "github",
-    "started_at": "2026-12-12T23:51:01.469962+00:00",
-    "finished_at": "2026-12-12T23:51:05.002659+00:00",
-    "duration_seconds": 3.53,
-    "new_detections": 136,
-    "sweep_number": 513,
+    "started_at": "2026-12-13T12:31:56.933581+00:00",
+    "finished_at": "2026-12-13T12:32:07.792481+00:00",
+    "duration_seconds": 10.86,
+    "new_detections": 96,
+    "sweep_number": 514,
     "status": "warning"
   },
   "last_transcript_run": {
@@ -51,19 +51,19 @@
     }
   },
   "detections": {
-    "total": 1847,
-    "new_this_run": 136,
+    "total": 1828,
+    "new_this_run": 96,
     "by_platform": {
-      "YouTube": 315,
-      "Substack": 107,
-      "Google Alerts": 1425
+      "YouTube": 310,
+      "Google Alerts": 1413,
+      "Substack": 105
     }
   },
   "transcripts": {
     "downloaded_total": 0,
     "downloaded_this_run": 0,
     "linked_to_live_feed": 0,
-    "awaiting_collection": 315,
+    "awaiting_collection": 310,
     "unavailable": 0,
     "coverage_percent": 0.0,
     "retry_queue": 1,
@@ -72,10 +72,14 @@
   "sources": {
     "configured": 29,
     "enabled": 28,
-    "successful": 25,
-    "failed": 3,
-    "items_read": 264,
+    "successful": 24,
+    "failed": 4,
+    "items_read": 246,
     "failures": [
+      {
+        "source": "Johnny Rocket",
+        "error": "RuntimeError: <unknown>:2:1326: not well-formed (invalid token)"
+      },
       {
         "source": "KatyDid",
         "error": "RuntimeError: <unknown>:3:11: not well-formed (invalid token)"
@@ -91,7 +95,7 @@
     ]
   },
   "archive": {
-    "updated_at": "2026-12-12T23:51:05.001477+00:00",
+    "updated_at": "2026-12-13T12:32:07.790812+00:00",
     "months": [
       {
         "month": "2023-06",
@@ -205,17 +209,17 @@
       },
       {
         "month": "2026-12",
-        "items": 809,
+        "items": 829,
         "path": "2026-12.json"
       }
     ],
     "month_count": 23,
-    "total_archived_detections": 9217
+    "total_archived_detections": 9237
   },
   "warnings": [
-    "3 source(s) failed during the latest scan.",
+    "4 source(s) failed during the latest scan.",
     "Transcript collection is blocked by YouTube.",
-    "315 YouTube detections are awaiting transcripts."
+    "310 YouTube detections are awaiting transcripts."
   ],
   "errors": []
 }
