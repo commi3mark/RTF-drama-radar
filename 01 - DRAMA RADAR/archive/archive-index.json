@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T19:51:46.013742+00:00",
+  "updated_at": "2026-12-20T23:11:59.429133+00:00",
   "months": [
     {
       "month": "2023-06",
@@ -113,10 +113,10 @@
     },
     {
       "month": "2026-12",
-      "items": 1283,
+      "items": 1290,
       "path": "2026-12.json"
     }
   ],
   "month_count": 23,
-  "total_archived_detections": 9691
+  "total_archived_detections": 9698
 }

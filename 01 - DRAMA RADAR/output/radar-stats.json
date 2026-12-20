@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T19:51:46.016362+00:00",
+  "updated_at": "2026-12-20T23:11:59.431598+00:00",
   "health": {
     "status": "stalled",
     "summary": "Transcript collection is blocked by YouTube.",
@@ -10,11 +10,11 @@
   },
   "last_scan": {
     "runner": "github",
-    "started_at": "2026-12-20T19:51:43.119019+00:00",
-    "finished_at": "2026-12-20T19:51:46.015612+00:00",
-    "duration_seconds": 2.9,
-    "new_detections": 95,
-    "sweep_number": 532,
+    "started_at": "2026-12-20T23:11:56.412712+00:00",
+    "finished_at": "2026-12-20T23:11:59.430881+00:00",
+    "duration_seconds": 3.02,
+    "new_detections": 82,
+    "sweep_number": 533,
     "status": "warning"
   },
   "last_transcript_run": {
@@ -51,11 +51,11 @@
     }
   },
   "detections": {
-    "total": 1907,
-    "new_this_run": 95,
+    "total": 1895,
+    "new_this_run": 82,
     "by_platform": {
       "YouTube": 291,
-      "Google Alerts": 1521,
+      "Google Alerts": 1509,
       "Substack": 95
     }
   },
@@ -95,7 +95,7 @@
     ]
   },
   "archive": {
-    "updated_at": "2026-12-20T19:51:46.013742+00:00",
+    "updated_at": "2026-12-20T23:11:59.429133+00:00",
     "months": [
       {
         "month": "2023-06",
@@ -209,12 +209,12 @@
       },
       {
         "month": "2026-12",
-        "items": 1283,
+        "items": 1290,
         "path": "2026-12.json"
       }
     ],
     "month_count": 23,
-    "total_archived_detections": 9691
+    "total_archived_detections": 9698
   },
   "warnings": [
     "4 source(s) failed during the latest scan.",
