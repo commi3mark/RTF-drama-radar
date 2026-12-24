@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T00:02:05.218566+00:00",
+  "updated_at": "2026-12-24T11:15:09.761192+00:00",
   "health": {
     "status": "stalled",
     "summary": "Transcript collection is blocked by YouTube.",
@@ -10,11 +10,11 @@
   },
   "last_scan": {
     "runner": "github",
-    "started_at": "2026-12-24T00:02:02.200418+00:00",
-    "finished_at": "2026-12-24T00:02:05.217810+00:00",
-    "duration_seconds": 3.02,
-    "new_detections": 93,
-    "sweep_number": 542,
+    "started_at": "2026-12-24T11:15:06.977326+00:00",
+    "finished_at": "2026-12-24T11:15:09.760358+00:00",
+    "duration_seconds": 2.78,
+    "new_detections": 92,
+    "sweep_number": 543,
     "status": "warning"
   },
   "last_transcript_run": {
@@ -51,19 +51,19 @@
     }
   },
   "detections": {
-    "total": 1898,
-    "new_this_run": 93,
+    "total": 1883,
+    "new_this_run": 92,
     "by_platform": {
-      "YouTube": 282,
-      "Google Alerts": 1516,
-      "Substack": 100
+      "YouTube": 279,
+      "Google Alerts": 1505,
+      "Substack": 99
     }
   },
   "transcripts": {
     "downloaded_total": 0,
     "downloaded_this_run": 0,
     "linked_to_live_feed": 0,
-    "awaiting_collection": 282,
+    "awaiting_collection": 279,
     "unavailable": 0,
     "coverage_percent": 0.0,
     "retry_queue": 1,
@@ -95,7 +95,7 @@
     ]
   },
   "archive": {
-    "updated_at": "2026-12-24T00:02:05.215803+00:00",
+    "updated_at": "2026-12-24T11:15:09.758877+00:00",
     "months": [
       {
         "month": "2023-06",
@@ -209,17 +209,17 @@
       },
       {
         "month": "2026-12",
-        "items": 1483,
+        "items": 1499,
         "path": "2026-12.json"
       }
     ],
     "month_count": 23,
-    "total_archived_detections": 9891
+    "total_archived_detections": 9907
   },
   "warnings": [
     "4 source(s) failed during the latest scan.",
     "Transcript collection is blocked by YouTube.",
-    "282 YouTube detections are awaiting transcripts."
+    "279 YouTube detections are awaiting transcripts."
   ],
   "errors": []
 }
