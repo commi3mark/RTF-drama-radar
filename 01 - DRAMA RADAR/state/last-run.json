@@ -1,9 +1,9 @@
 {
   "runner": "github",
-  "started_at": "2026-12-24T23:58:54.896560+00:00",
-  "finished_at": "2026-12-24T23:58:57.861181+00:00",
-  "duration_seconds": 2.96,
-  "new_detections": 100,
-  "sweep_number": 545,
+  "started_at": "2026-12-25T05:44:00.261834+00:00",
+  "finished_at": "2026-12-25T05:44:02.175434+00:00",
+  "duration_seconds": 1.91,
+  "new_detections": 18,
+  "sweep_number": 546,
   "status": "warning"
 }
