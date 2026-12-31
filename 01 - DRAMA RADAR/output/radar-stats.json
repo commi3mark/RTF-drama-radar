@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T05:39:24.064665+00:00",
+  "updated_at": "2026-12-31T16:07:48.807891+00:00",
   "health": {
     "status": "stalled",
     "summary": "Transcript collection is blocked by YouTube.",
@@ -10,11 +10,11 @@
   },
   "last_scan": {
     "runner": "github",
-    "started_at": "2026-12-31T05:39:21.694146+00:00",
-    "finished_at": "2026-12-31T05:39:24.063831+00:00",
-    "duration_seconds": 2.37,
-    "new_detections": 38,
-    "sweep_number": 564,
+    "started_at": "2026-12-31T16:07:41.216746+00:00",
+    "finished_at": "2026-12-31T16:07:48.807099+00:00",
+    "duration_seconds": 7.59,
+    "new_detections": 121,
+    "sweep_number": 565,
     "status": "warning"
   },
   "last_transcript_run": {
@@ -51,19 +51,19 @@
     }
   },
   "detections": {
-    "total": 1897,
-    "new_this_run": 38,
+    "total": 1908,
+    "new_this_run": 121,
     "by_platform": {
-      "Google Alerts": 1553,
-      "YouTube": 243,
-      "Substack": 101
+      "YouTube": 246,
+      "Substack": 103,
+      "Google Alerts": 1559
     }
   },
   "transcripts": {
     "downloaded_total": 0,
     "downloaded_this_run": 0,
     "linked_to_live_feed": 0,
-    "awaiting_collection": 243,
+    "awaiting_collection": 246,
     "unavailable": 0,
     "coverage_percent": 0.0,
     "retry_queue": 1,
@@ -72,36 +72,12 @@
   "sources": {
     "configured": 29,
     "enabled": 28,
-    "successful": 14,
-    "failed": 14,
-    "items_read": 100,
+    "successful": 25,
+    "failed": 3,
+    "items_read": 271,
     "failures": [
       {
-        "source": "Johnny Rocket",
-        "error": "RuntimeError: <unknown>:2:1326: not well-formed (invalid token)"
-      },
-      {
-        "source": "Ethan Van Sciver",
-        "error": "RuntimeError: <unknown>:3:11: not well-formed (invalid token)"
-      },
-      {
-        "source": "Frog Tony",
-        "error": "RuntimeError: <unknown>:3:11: not well-formed (invalid token)"
-      },
-      {
         "source": "KatyDid",
-        "error": "RuntimeError: <unknown>:3:11: not well-formed (invalid token)"
-      },
-      {
-        "source": "Liam Gray",
-        "error": "RuntimeError: <unknown>:3:11: not well-formed (invalid token)"
-      },
-      {
-        "source": "Shane Davis",
-        "error": "RuntimeError: <unknown>:3:11: not well-formed (invalid token)"
-      },
-      {
-        "source": "Eric July",
         "error": "RuntimeError: <unknown>:3:11: not well-formed (invalid token)"
       },
       {
@@ -109,33 +85,13 @@
         "error": "RuntimeError: <unknown>:3:11: not well-formed (invalid token)"
       },
       {
-        "source": "Ministry of Dude",
-        "error": "RuntimeError: <unknown>:3:11: not well-formed (invalid token)"
-      },
-      {
-        "source": "FFS Cast",
-        "error": "RuntimeError: <unknown>:3:11: not well-formed (invalid token)"
-      },
-      {
-        "source": "Ya Boi Zack",
-        "error": "RuntimeError: <unknown>:3:11: not well-formed (invalid token)"
-      },
-      {
-        "source": "Finatra",
-        "error": "RuntimeError: <unknown>:3:11: not well-formed (invalid token)"
-      },
-      {
         "source": "Dark Gift",
-        "error": "RuntimeError: <unknown>:3:11: not well-formed (invalid token)"
-      },
-      {
-        "source": "Piper",
         "error": "RuntimeError: <unknown>:3:11: not well-formed (invalid token)"
       }
     ]
   },
   "archive": {
-    "updated_at": "2026-12-31T05:39:24.061066+00:00",
+    "updated_at": "2026-12-31T16:07:48.805883+00:00",
     "months": [
       {
         "month": "2023-06",
@@ -249,17 +205,17 @@
       },
       {
         "month": "2026-12",
-        "items": 1917,
+        "items": 1944,
         "path": "2026-12.json"
       }
     ],
     "month_count": 23,
-    "total_archived_detections": 10325
+    "total_archived_detections": 10352
   },
   "warnings": [
-    "14 source(s) failed during the latest scan.",
+    "3 source(s) failed during the latest scan.",
     "Transcript collection is blocked by YouTube.",
-    "243 YouTube detections are awaiting transcripts."
+    "246 YouTube detections are awaiting transcripts."
   ],
   "errors": []
 }
