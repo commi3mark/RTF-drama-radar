@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T22:00:57.396219+00:00",
+  "updated_at": "2027-01-02T05:28:45.485394+00:00",
   "health": {
     "status": "stalled",
     "summary": "Transcript collection is blocked by YouTube.",
@@ -10,11 +10,11 @@
   },
   "last_scan": {
     "runner": "github",
-    "started_at": "2027-01-01T22:00:53.802685+00:00",
-    "finished_at": "2027-01-01T22:00:57.395574+00:00",
-    "duration_seconds": 3.59,
-    "new_detections": 107,
-    "sweep_number": 568,
+    "started_at": "2027-01-02T05:28:38.857851+00:00",
+    "finished_at": "2027-01-02T05:28:45.484307+00:00",
+    "duration_seconds": 6.63,
+    "new_detections": 28,
+    "sweep_number": 569,
     "status": "warning"
   },
   "last_transcript_run": {
@@ -51,12 +51,12 @@
     }
   },
   "detections": {
-    "total": 1962,
-    "new_this_run": 107,
+    "total": 1974,
+    "new_this_run": 28,
     "by_platform": {
-      "YouTube": 247,
-      "Substack": 103,
-      "Google Alerts": 1612
+      "Google Alerts": 1623,
+      "Substack": 104,
+      "YouTube": 247
     }
   },
   "transcripts": {
@@ -72,16 +72,40 @@
   "sources": {
     "configured": 29,
     "enabled": 28,
-    "successful": 24,
-    "failed": 4,
-    "items_read": 264,
+    "successful": 12,
+    "failed": 16,
+    "items_read": 99,
     "failures": [
+      {
+        "source": "Commi3 Mark",
+        "error": "RuntimeError: <unknown>:3:11: not well-formed (invalid token)"
+      },
       {
         "source": "Johnny Rocket",
         "error": "RuntimeError: <unknown>:2:1326: not well-formed (invalid token)"
       },
       {
+        "source": "Ethan Van Sciver",
+        "error": "RuntimeError: <unknown>:3:11: not well-formed (invalid token)"
+      },
+      {
+        "source": "Frog Tony",
+        "error": "RuntimeError: <unknown>:3:11: not well-formed (invalid token)"
+      },
+      {
         "source": "KatyDid",
+        "error": "RuntimeError: <unknown>:3:11: not well-formed (invalid token)"
+      },
+      {
+        "source": "Elissa Clips",
+        "error": "RuntimeError: <unknown>:3:11: not well-formed (invalid token)"
+      },
+      {
+        "source": "Liam Gray",
+        "error": "RuntimeError: <unknown>:3:11: not well-formed (invalid token)"
+      },
+      {
+        "source": "Shane Davis",
         "error": "RuntimeError: <unknown>:3:11: not well-formed (invalid token)"
       },
       {
@@ -89,13 +113,37 @@
         "error": "RuntimeError: <unknown>:3:11: not well-formed (invalid token)"
       },
       {
+        "source": "Ministry of Dude",
+        "error": "RuntimeError: <unknown>:3:11: not well-formed (invalid token)"
+      },
+      {
+        "source": "FFS Cast",
+        "error": "RuntimeError: <unknown>:3:11: not well-formed (invalid token)"
+      },
+      {
+        "source": "ComicsGate Commandos",
+        "error": "RuntimeError: <unknown>:3:11: not well-formed (invalid token)"
+      },
+      {
+        "source": "Ya Boi Zack",
+        "error": "RuntimeError: <unknown>:3:11: not well-formed (invalid token)"
+      },
+      {
+        "source": "Finatra",
+        "error": "RuntimeError: <unknown>:3:11: not well-formed (invalid token)"
+      },
+      {
         "source": "Dark Gift",
+        "error": "RuntimeError: <unknown>:3:11: not well-formed (invalid token)"
+      },
+      {
+        "source": "Piper",
         "error": "RuntimeError: <unknown>:3:11: not well-formed (invalid token)"
       }
     ]
   },
   "archive": {
-    "updated_at": "2027-01-01T22:00:57.394473+00:00",
+    "updated_at": "2027-01-02T05:28:45.482490+00:00",
     "months": [
       {
         "month": "2023-06",
@@ -209,20 +257,20 @@
       },
       {
         "month": "2026-12",
-        "items": 1984,
+        "items": 1985,
         "path": "2026-12.json"
       },
       {
         "month": "2027-01",
-        "items": 64,
+        "items": 91,
         "path": "2027-01.json"
       }
     ],
     "month_count": 24,
-    "total_archived_detections": 10456
+    "total_archived_detections": 10484
   },
   "warnings": [
-    "4 source(s) failed during the latest scan.",
+    "16 source(s) failed during the latest scan.",
     "Transcript collection is blocked by YouTube.",
     "247 YouTube detections are awaiting transcripts."
   ],
